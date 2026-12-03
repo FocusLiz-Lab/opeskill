@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-10-29",
+  "updated_on": "2026-12-03",
   "before": 992,
   "after": 992,
   "added": 0,
@@ -7,7 +7,7 @@
   "added_source_groups": 0,
   "no_qualifying_units": 0,
   "latest_atom_date": "2026-02-20",
-  "source_scope": "youtube_transcript and articles; existing historical atoms preserved; X not refreshed",
+  "source_scope": "youtube_transcript and articles; Chinese manuscripts only; existing historical atoms preserved; X not refreshed",
   "source_gap": "No local Naval source folder found; existing library retained",
   "files": [
     {

@@ -1,12 +1,24 @@
 {
   "updated_on": "2026-12-03",
   "experts": {
-    "ahs": 15565,
-    "dks": 11741,
-    "hbs": 32121,
-    "lhs": 5001,
-    "mrs": 17692,
+    "ahs": 15578,
+    "dks": 10041,
+    "hbs": 32214,
+    "lhs": 5104,
+    "mrs": 17632,
     "nrs": 992,
-    "rts": 10760
+    "rts": 10235
+  },
+  "dks": {
+    "updated_on": "2026-12-03",
+    "before": 9514,
+    "after": 10041,
+    "added": 527,
+    "local_source_groups": 165,
+    "added_source_groups": 104,
+    "no_qualifying_units": 61,
+    "latest_atom_date": "2026-11-26",
+    "source_scope": "Chinese documents from knowledge_base preferred; unique root-level additions included; hidden work directories excluded; existing historical atoms preserved; X not refreshed",
+    "source_gap": null
   }
 }
