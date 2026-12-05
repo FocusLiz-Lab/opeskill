@@ -28,8 +28,8 @@
     },
     "https://www.youtube.com/watch?v=Xc_mWstSM6U": {
       "source_path": "youtube_transcript/01 行动力与自我改变/261121 如果你和别人相处时感到焦虑，一定要看这支视频 - 沟通专家 Vinh Giang.md",
-      "sha256": "c019a1e59018d0f41007aca6dafeef8030c27e0c7de25ab9532a340be2564dc0",
-      "atoms": 20
+      "sha256": "950b955971254ff88f0b2e4c2cd9c03d98b8b7410d1bfc8471b513a27cc2b020",
+      "atoms": 23
     },
     "https://www.youtube.com/watch?v=Anlh9h-W7H0": {
       "source_path": "youtube_transcript/01 行动力与自我改变/261123 我花了58年才想明白的事，48分钟讲给你听.md",
@@ -70,6 +70,36 @@
       "source_path": "youtube_transcript/03 关系健康与生活智慧/261119 如何比 99% 的人更会说话：顶级沟通专家的完整方法论.md",
       "sha256": "2fb0d92b4e467d4bb35d59980cd9536252cb0acf70c8273f0f3f72466151bee3",
       "atoms": 14
+    },
+    "https://www.youtube.com/watch?v=duWUa9Md_tU": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/260817 前中情局间谍教你：如何建立坚不可摧的自信、消除自我怀疑、重塑自我.md",
+      "sha256": "a36fe326e91260918c1f9071bef10e96fc24eacaf49c6002b7b7f3519df55336",
+      "atoms": 13
+    },
+    "https://www.youtube.com/watch?v=N7rShowwYro": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261126 美好人生的秘诀：如何收获幸福、更深的亲密关系与更多联结.md",
+      "sha256": "8c91dfc394ad67ae6b52b50d06bb4c708e5fb165dbec70e190cb98c993465375",
+      "atoms": 33
+    },
+    "https://www.youtube.com/watch?v=M6KFJxYoot0": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261130 如何次次得偿所愿：哈佛谈判专家教你具体该怎么说.md",
+      "sha256": "4b82136a3a5978dba7fd4bf4b4e2644eb833001937ea985e7aa870f6a1059776",
+      "atoms": 33
+    },
+    "https://www.youtube.com/watch?v=rPP5jRPsKHo": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261203 真正需要的 5 种补剂（别再浪费钱了）- Dr. Rhonda Patrick.md",
+      "sha256": "03fe106ede60d45fc3df6fb9dc98407e3ddc3b9a31ee28e4bd2ada51b367aa53",
+      "atoms": 51
+    },
+    "https://www.youtube.com/watch?v=nUPQImuDUng": {
+      "source_path": "youtube_transcript/02 情绪与心理疗愈/260820 ADHD医生教你如何专注、停止拖延、管理情绪，并掌控生活.md",
+      "sha256": "23d5a5eba9094254b7e5ae7894555d58192c1bd5efa30782181ca30857de1072",
+      "atoms": 18
+    },
+    "https://www.youtube.com/watch?v=3J5VcQIlAck": {
+      "source_path": "youtube_transcript/03 关系健康与生活智慧/260824 30年婚姻教会我的3件事——真希望早点有人告诉我.md",
+      "sha256": "05a08cfbfca14037b7cb94319270d0bdb8f9e69914c01a969ac923f1d179f433",
+      "atoms": 16
     }
   }
 }
