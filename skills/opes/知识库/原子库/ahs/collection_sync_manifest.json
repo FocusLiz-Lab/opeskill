@@ -35,6 +35,16 @@
       "source_path": "youtube_transcript/03 营销获客与品牌增长/261108 如何赚到你“应得”之外的钱（我的2027框架）.md",
       "sha256": "7d5e1296608b337395c6a9d64ca689199d9f53bab6d6f1868e64e856dff9002b",
       "atoms": 25
+    },
+    "https://www.youtube.com/watch?v=H8QfAfCbOXs": {
+      "source_path": "youtube_transcript/02 销售成交与高客单价/261016 如果创业能重来，我会更早做这件事.md",
+      "sha256": "bddd971add8dd7240251a06a27db3f7dddda4824ccc6e3cd4be3c0e03b91ab7b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=oUmxbNB6BH0": {
+      "source_path": "youtube_transcript/03 营销获客与品牌增长/261129 很遗憾，做生意其实就这么简单.md",
+      "sha256": "c13d2e939c06d4266bf17f30d251f9a876dffe7f23919b12f9ea3c2619beb66f",
+      "atoms": 12
     }
   }
 }
