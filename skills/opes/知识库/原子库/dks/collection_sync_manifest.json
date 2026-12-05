@@ -1,0 +1,65 @@
+{
+  "extraction": "ckw-collected-semantic-v1",
+  "sources": {
+    "https://www.youtube.com/watch?v=609vZAF0JVI": {
+      "source_path": "youtube_transcript/❹ DK视频转录01 自媒体赚钱 一人商业模式主题内容【持续更新】/220423 7本改变你人生的书（2022）.md",
+      "sha256": "5783e728b0be8c96ac2f24c03f61d8189002fed2d285c048d27fc2cc302f00de",
+      "atoms": 13
+    },
+    "https://www.youtube.com/watch?v=CshMqdaUGcQ": {
+      "source_path": "youtube_transcript/❹ DK视频转录01 自媒体赚钱 一人商业模式主题内容【持续更新】/260522 在获得超过1亿次观看后，这是我当初最希望拥有的内容系统.md",
+      "sha256": "d01feb7bbadd11cf25ad12c25d2be36df0d4e036fc90c1bcf3c73abc2f1a542a",
+      "atoms": 9
+    },
+    "https://www.youtube.com/watch?v=Qk8rSlDR8z4": {
+      "source_path": "youtube_transcript/❹ DK视频转录04 思考篇/260819 战略思维的艺术（如何在你做的任何事情上取得巨大成功）.md",
+      "sha256": "727a74489db8fd8e0d7ae8a93db17e3b76013391068b358af7669da8b8d75adf",
+      "atoms": 28
+    },
+    "articles/.work/root-article-migration-backup/20260906/260828 我们正处于数字文艺复兴之中，请抓住这个机会.md": {
+      "source_path": "articles/.work/root-article-migration-backup/20260906/260828 我们正处于数字文艺复兴之中，请抓住这个机会.md",
+      "sha256": "163891cb785997ec36984b1096fd946b1fdf1eacc9ec9321e95d42afa86a4659",
+      "atoms": 15
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260820 给我20分钟，我让你变得无法被操控.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260820 给我20分钟，我让你变得无法被操控.md",
+      "sha256": "b4d2cd470144512c12535f79e6515ec88985634ab1915aaf6834f335af3f3b4a",
+      "atoms": 16
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260828 我们正处数字文艺复兴之中，请抓住机遇。.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260828 我们正处数字文艺复兴之中，请抓住机遇。.md",
+      "sha256": "2687caf5c72d59d270e22d116383dfd5a833c44272bbdfcf8d80c2b36205733c",
+      "atoms": 11
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260913 想要成功，你必须有点“妄想症”.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260913 想要成功，你必须有点“妄想症”.md",
+      "sha256": "e3a73e0899f609715375b7065c9308d9bba78fa7f09f230445b7c1620c18dbe7",
+      "atoms": 6
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260920 如何开启全新的人生.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260920 如何开启全新的人生.md",
+      "sha256": "380b3bb8562c79b8e4a8df3dc45109bd7c7492c109a83a42c381ac20cd103193",
+      "atoms": 4
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/261006 完整课程：如何把你的兴趣变成一门赚钱的生活方式生意.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261006 完整课程：如何把你的兴趣变成一门赚钱的生活方式生意.md",
+      "sha256": "63ce229ec190cfb49cde930832d1fa743d5fd6464fcf3f4ca3b79104343d7035",
+      "atoms": 24
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/261021 网红已死，匠人时代已来.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261021 网红已死，匠人时代已来.md",
+      "sha256": "979491981d25fc1191ab615cf2dff973b335ff8f5b4879a732436f841d523d40",
+      "atoms": 12
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/261104 2027年最赚钱的AI创业项目.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261104 2027年最赚钱的AI创业项目.md",
+      "sha256": "39974ed8a34279c1bd1377dbb5a19aeabf99f262ef85e8b1329faec074ea65e7",
+      "atoms": 16
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/261126 改变了我人生的深度工作流程.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261126 改变了我人生的深度工作流程.md",
+      "sha256": "810775d648036f90660eeb0a405f0a810d3ea077540258119e382b20cb450ee5",
+      "atoms": 17
+    }
+  }
+}
