@@ -1,0 +1,70 @@
+{
+  "extraction": "ckw-collected-semantic-v1",
+  "sources": {
+    "https://www.youtube.com/watch?v=tTClkWZqRpA": {
+      "source_path": "youtube_transcript/❶ 视频转录文01 价格行为与技术分析/130413 我最喜欢的K线形态.md",
+      "sha256": "ccc9bcfdaeb24fff00ee4fc95ad4b866a93ac0b46dc4799bf7173e85e13a4dfd",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=Zln0W9cSEHQ": {
+      "source_path": "youtube_transcript/❶ 视频转录文02 交易指标与工具/190624 如何在MT4上安装自定义指标（分步指南）.md",
+      "sha256": "21d3af729dbfb861fc149665812d626b36447c2c513fa8b8dd4cad0d585b3864",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=Y1Qukxjz1tY": {
+      "source_path": "youtube_transcript/❶ 视频转录文02 交易指标与工具/191025 如何使用Tradingview筛选器（第6-8集）.md",
+      "sha256": "f79074b74c81528d3f459e3ff662e3b08dacedb1806e1de9f273a669a0d8138e",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=clAQxb-PMSI": {
+      "source_path": "youtube_transcript/❶ 视频转录文03 交易策略与系统/180104 一个真正有效的均线交易策略.md",
+      "sha256": "c9214e0086fbc3861ecf016a1d392a1b46e1c8afd8be1592850e1c813a2f761f",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=r-umiWmGBCs": {
+      "source_path": "youtube_transcript/❶ 视频转录文03 交易策略与系统/180904 7个外汇交易技巧与窍门（一夜之间成为更优秀的交易者）.md",
+      "sha256": "81c59ce80f59819aebd95a4ee51415997b09d17c6a5ddefcfb4437ecb4630519",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=aWN5oeVWA2A": {
+      "source_path": "youtube_transcript/❶ 视频转录文03 交易策略与系统/180920 趋势反转：3种强大策略，提前察觉趋势变化.md",
+      "sha256": "b898f81d53b19d6b41614d2b432b4d88f77752321f96f6dc2ca91012415ff45c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=zSan_GjCxoA": {
+      "source_path": "youtube_transcript/❶ 视频转录文05 交易心理与成长路径/150629 你知道交易结果是随机的吗？.md",
+      "sha256": "e1fa2945f8a66274ce2d7d9f3a36db57afe6430f49218be51514ed4066bb7e89",
+      "atoms": 10
+    },
+    "https://www.youtube.com/watch?v=JNA9mLNTTB8": {
+      "source_path": "youtube_transcript/❶ 视频转录文05 交易心理与成长路径/190123 谢谢你！没有你我做不到.md",
+      "sha256": "b157ae819051582c9f00a5b9a3fba33a075dbfd0578436a2a457e654a15ba41b",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=nTz5dbNgXBg": {
+      "source_path": "youtube_transcript/❶ 视频转录文06 市场分析与行情复盘/130721 周度分析 21-07-13.md",
+      "sha256": "6a2fe8b4446c104a88dc091db5aae3591741f3c27fc08bdb21c78d4d03d6db12",
+      "atoms": 6
+    },
+    "https://www.youtube.com/watch?v=K3pHBwTK5u8": {
+      "source_path": "youtube_transcript/❶ 视频转录文08 行业认知与杂项/150805 什么是期货？.md",
+      "sha256": "f7f0da6ec64526a22f61b8b8aff3f682dd0863b6b222d85892e579787bd5ac08",
+      "atoms": 6
+    },
+    "https://www.youtube.com/watch?v=yFx0CPDeYb4": {
+      "source_path": "youtube_transcript/❶ 视频转录文08 行业认知与杂项/190615 获取您的点值计算器（免费）.md",
+      "sha256": "78d4639021c2d8d01fbaaf5a5cbc44d201aa91005e789529c4febdbe33f12873",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=Ki8OKYdyzV0": {
+      "source_path": "youtube_transcript/❶ 视频转录文08 行业认知与杂项/191023 如何在Tradingview上快速切换时间框架（第5-8集）.md",
+      "sha256": "976de37c0f6032ea39fb5a75e98403a0bf0951054f1df6a1c8bfde5b428eeeb9",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=op56QX3wjac": {
+      "source_path": "youtube_transcript/❶ 视频转录文08 行业认知与杂项/191026 TradingView 奖金小贴士（第8-8集）.md",
+      "sha256": "65dc10cd1dc9f8355d0c7b9f555d9fb9bafbfb901a43663765e92d30df8232c7",
+      "atoms": 11
+    }
+  }
+}
