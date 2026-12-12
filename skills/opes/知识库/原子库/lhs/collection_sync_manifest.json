@@ -20,6 +20,16 @@
       "source_path": "youtube_transcript/08 人物故事访谈与幕后/261112 不搞清楚这一点，你的生意根本不可能增长.md",
       "sha256": "40ed8011306f439ca91df55bce2b7deed892deb3e0b17bbfc19b8cdf6af59440",
       "atoms": 16
+    },
+    "https://www.youtube.com/watch?v=ATVKcLpwd_s": {
+      "source_path": "youtube_transcript/01 领导力与管理/261202 只要 17 分钟，我就能让所有人都尊重你这位领导者.md",
+      "sha256": "5e954bfe31cefcb4ab3665e559d1cffda0b5d8d8345fd5aea99543a4c21a34ae",
+      "atoms": 10
+    },
+    "https://www.youtube.com/watch?v=ZcerO48qbkI": {
+      "source_path": "youtube_transcript/08 人物故事访谈与幕后/261014 别再解决问题，直接删除它们。.md",
+      "sha256": "e64b78e2360ca00c77d4ca0a61df5eb5e155d3fd77446a2a73a81e3198b2d35d",
+      "atoms": 8
     }
   }
 }
