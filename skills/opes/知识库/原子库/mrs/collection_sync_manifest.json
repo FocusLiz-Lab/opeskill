@@ -88,8 +88,8 @@
     },
     "https://www.youtube.com/watch?v=rPP5jRPsKHo": {
       "source_path": "youtube_transcript/01 行动力与自我改变/261203 真正需要的 5 种补剂（别再浪费钱了）- Dr. Rhonda Patrick.md",
-      "sha256": "03fe106ede60d45fc3df6fb9dc98407e3ddc3b9a31ee28e4bd2ada51b367aa53",
-      "atoms": 51
+      "sha256": "40731e8090dfb0b2180a413bebbafc3a3a9aab0101bf0f4aed16f18fcd3eb516",
+      "atoms": 34
     },
     "https://www.youtube.com/watch?v=nUPQImuDUng": {
       "source_path": "youtube_transcript/02 情绪与心理疗愈/260820 ADHD医生教你如何专注、停止拖延、管理情绪，并掌控生活.md",
@@ -100,6 +100,16 @@
       "source_path": "youtube_transcript/03 关系健康与生活智慧/260824 30年婚姻教会我的3件事——真希望早点有人告诉我.md",
       "sha256": "05a08cfbfca14037b7cb94319270d0bdb8f9e69914c01a969ac923f1d179f433",
       "atoms": 16
+    },
+    "https://www.youtube.com/watch?v=qyA5_uVIEy0": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261210 顶尖脑科学家：如何激活100%的大脑，改变你的人生体验.md",
+      "sha256": "2ccd59d2fb8218238739b9b1206dbd96d7c5f76867ad0b17038c22cb50ebefe8",
+      "atoms": 34
+    },
+    "https://www.youtube.com/watch?v=B0uqpHvVwjw": {
+      "source_path": "youtube_transcript/03 关系健康与生活智慧/261207 如何吸引更多好运、快乐与机遇.md",
+      "sha256": "ad7fe926985b5b3e41f33ca937fc33464a8e969b864c8fa44c8f514b94be0c78",
+      "atoms": 37
     }
   }
 }
