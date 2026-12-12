@@ -45,6 +45,11 @@
       "source_path": "youtube_transcript/03 营销获客与品牌增长/261129 很遗憾，做生意其实就这么简单.md",
       "sha256": "c13d2e939c06d4266bf17f30d251f9a876dffe7f23919b12f9ea3c2619beb66f",
       "atoms": 12
+    },
+    "https://www.youtube.com/watch?v=Lrew77330hc": {
+      "source_path": "youtube_transcript/02 销售成交与高客单价/261206 2026 年我踩过的 15 个残酷商业教训.md",
+      "sha256": "3c61af734e9874be92c26c010487240df389ea462d8ca1ba704121846138f9b2",
+      "atoms": 21
     }
   }
 }
