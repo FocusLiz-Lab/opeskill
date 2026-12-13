@@ -1,0 +1,40 @@
+{
+  "extraction": "ckw-collected-semantic-v1",
+  "sources": {
+    "https://www.youtube.com/watch?v=KVDs3-zuTyo": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261126 精华合集：如何更好地学习，创造你最好的未来 - Tim Ferriss.md",
+      "sha256": "e8739c25cba8146951d25f1a0740a553fb59550ce3872239cd10482e2d6f2b07",
+      "atoms": 12
+    },
+    "https://www.youtube.com/watch?v=MqVTEJSLqr0": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261130 男性与女性的记忆差异 - 拉里·卡希尔博士.md",
+      "sha256": "1245591960b3ab7b9028d7f6d4610d760ef5d88f265b191fe3bbb805197f0b25",
+      "atoms": 72
+    },
+    "https://www.youtube.com/watch?v=69dViygYEyI": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261203 基础必修课：如何打造体能与耐力 - Dr. Andy Galpin.md",
+      "sha256": "7dd13f038639179c8c0efe0e36c61cf5c30eb1af2c745cc040c4ac4771c93104",
+      "atoms": 19
+    },
+    "https://www.youtube.com/watch?v=2MVPbYbZ7ao": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261207 掌握专注力、学习与创造力 - Vinod Menon 博士.md",
+      "sha256": "36be14cac178b603123e13c956681c9b85d880c62eebb0530aef8f4cf3a3a104",
+      "atoms": 91
+    },
+    "https://www.youtube.com/watch?v=XViYVrtQgYo": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261210 核心精要：冥想的科学原理与有效练习法.md",
+      "sha256": "e30c5bcf4dc7531ac2d5dcf2e0d1a015f771eea94779acb3c7755fa56569a953",
+      "atoms": 18
+    },
+    "https://www.youtube.com/watch?v=-e9ErUozQo4": {
+      "source_path": "youtube_transcript/视频转录06 身体调控与长期健康/260531 现场活动问答：安德鲁·休伯曼博士在布里斯班会展中心.md",
+      "sha256": "8af7fae1527067e90dfe6bbc66b3b7753a9f2ef75f742657d73d7e8e75b57c22",
+      "atoms": 68
+    },
+    "https://www.youtube.com/watch?v=brzkTni-nTQ": {
+      "source_path": "youtube_transcript/视频转录07 关系沟通与人生策略/261123 活在当下的力量，让生命更丰盈 - 埃克哈特·托利.md",
+      "sha256": "1c1f54a450ca264b16e646346b3117a3beb10e5a84f6d7bd901de7bfdd4abdae",
+      "atoms": 59
+    }
+  }
+}
