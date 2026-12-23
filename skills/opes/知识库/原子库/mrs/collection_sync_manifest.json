@@ -110,6 +110,11 @@
       "source_path": "youtube_transcript/03 关系健康与生活智慧/261207 如何吸引更多好运、快乐与机遇.md",
       "sha256": "ad7fe926985b5b3e41f33ca937fc33464a8e969b864c8fa44c8f514b94be0c78",
       "atoms": 37
+    },
+    "https://www.youtube.com/watch?v=T2Et9WoP57E": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261221 2027 重启：7 个自问，让明年成为最好的一年.md",
+      "sha256": "d21d817124c6eb7132468d78ec5bb8c0cb963783f0a605de2dfb8489bab70ab0",
+      "atoms": 38
     }
   }
 }
